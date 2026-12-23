@@ -1,0 +1,13 @@
+product_id,product,category,price,cost
+1,Mobile,Electronics,45000,39600
+2,Laptop,Electronics,95000,83600
+3,Headphones,Electronics,4000,3520
+4,Shirt,Clothing,2000,1240
+5,Jeans,Clothing,3500,2170
+6,Jacket,Clothing,6500,4030
+7,Blender,Home,7000,5110
+8,Lamp,Home,2500,1825
+9,Chair,Home,9000,6570
+10,Rice 5kg,Grocery,1800,1656
+11,Cooking Oil,Grocery,2600,2392
+12,Tea Pack,Grocery,900,828
